@@ -1,7 +1,7 @@
 # Joachim Rose
 
 Étudiant en informatique à **Epitech** (France) — Développement logiciel & systèmes.  
-[LinkedIn](https://linkedin.com/in/ton-profil) · [Email](mailto:ton.email@exemple.com)
+[LinkedIn](https://www.linkedin.com/in/joachim-rose-b9b4b33b1/) · [Email](mailto:rose.joachim.24@gmail.com)
 
 ---
 
